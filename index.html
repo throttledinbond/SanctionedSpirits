@@ -233,6 +233,10 @@
     .cc-mark { display: grid; justify-items: center; gap: 4px; text-align: center; color: #111; }
     .cc-name { font-family: "Anton", Impact, sans-serif; font-size: clamp(1.05rem, 4.4vw, 1.5rem); line-height: 1; letter-spacing: .04em; text-transform: uppercase; }
     .cc-sub { font-family: "Special Elite", "Courier New", monospace; font-size: clamp(.7rem, 2.4vw, .85rem); letter-spacing: .12em; text-transform: uppercase; color: #444; }
+    /* Text mark for American Cherry Smoke Show until its logo is ready */
+    .acss-mark { display: grid; justify-items: center; gap: 5px; text-align: center; color: #111; }
+    .acss-top { font-weight: 700; font-size: clamp(.68rem, 2.3vw, .82rem); letter-spacing: .22em; text-transform: uppercase; color: #8e1b24; }
+    .acss-name { font-family: "Anton", Impact, sans-serif; font-size: clamp(1.25rem, 5vw, 1.75rem); line-height: 1; letter-spacing: .05em; text-transform: uppercase; }
     .brand img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
 
     /* Contact form */
@@ -340,6 +344,14 @@
             <li><a href="https://www.tiktok.com/@cocktailsandcandor" target="_blank" rel="noopener">TikTok</a></li>
             <li><a href="https://www.youtube.com/@cocktailsandcandor" target="_blank" rel="noopener">YouTube</a></li>
             <li><a href="https://x.com/cocktailscandor" target="_blank" rel="noopener">X</a></li>
+          </ul>
+        </li>
+        <li class="brand">
+          <button class="brand-trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="links-acss">
+            <span class="acss-mark" role="img" aria-label="American Cherry Smoke Show"><span class="acss-top">American Cherry</span><span class="acss-name">Smoke Show</span></span>
+          </button>
+          <ul class="brand-links" id="links-acss" aria-label="American Cherry Smoke Show links">
+            <li><a href="https://www.americancherrysmokeshow.com" target="_blank" rel="noopener">Website</a></li>
           </ul>
         </li>
       </ul>
